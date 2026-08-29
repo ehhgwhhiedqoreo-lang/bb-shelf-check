@@ -1,0 +1,25 @@
+{
+  "name": "BB Shelf Check - In-store DS",
+  "short_name": "BB Shelf Check",
+  "description": "In-store DS near-expiry removal date checker for BigBasket shelf items.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1f14",
+  "theme_color": "#0b1f14",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

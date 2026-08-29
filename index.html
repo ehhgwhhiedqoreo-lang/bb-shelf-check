@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="BB Shelf Check" />
+<meta name="theme-color" content="#0b1f14" />
+<title>BB Shelf Check — In-store DS</title>
+<link rel="manifest" href="manifest.json" />
+<link rel="apple-touch-icon" href="icons/icon.svg" />
+<link rel="icon" href="icons/icon.svg" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+
+  <header class="app-header">
+    <span class="emoji">📦</span>
+    <h1>BB Shelf Check</h1>
+    <p class="subtitle">In-store DS • Near Expiry Checker</p>
+    <span class="badge"><span class="dot"></span>IN-STORE DS</span>
+  </header>
+
+  <div class="card">
+    <div class="field">
+      <label for="mfgDate">MFG Date</label>
+      <input type="date" id="mfgDate" />
+    </div>
+    <div class="field">
+      <label for="expDate">EXP Date</label>
+      <input type="date" id="expDate" />
+    </div>
+
+    <div class="btn-row">
+      <button type="button" id="check">CHECK</button>
+      <button type="button" id="clear">CLEAR</button>
+    </div>
+  </div>
+
+  <!-- RESULT -->
+  <div class="result-card" id="resultCard">
+    <div class="result-icon" id="resultIcon"></div>
+    <div class="result-title" id="resultTitle"></div>
+    <p class="result-sub" id="resultSub"></p>
+
+    <div class="result-date-block" id="resultDateBlock" style="display:none;">
+      <div class="label" id="resultDateLabel">REMOVE ON</div>
+      <div class="value" id="resultDateValue">--/--/----</div>
+    </div>
+
+    <div class="result-details" id="resultDetails"></div>
+  </div>
+
+  <!-- RULES -->
+  <button type="button" class="rules-toggle" id="rulesToggle" aria-expanded="false">
+    <span>View DS Rules</span>
+    <span class="chev">▾</span>
+  </button>
+  <div class="rules-panel" id="rulesPanel">
+    <div class="rule-row"><span class="rule-range">Up to 7 days</span><span class="rule-norm">2 days before</span></div>
+    <div class="rule-row"><span class="rule-range">8 to 15 days</span><span class="rule-norm">2 days before</span></div>
+    <div class="rule-row"><span class="rule-range">16 to 30 days</span><span class="rule-norm">5 days before</span></div>
+    <div class="rule-row"><span class="rule-range">31 to 60 days</span><span class="rule-norm">10 days before</span></div>
+    <div class="rule-row"><span class="rule-range">3 months</span><span class="rule-norm">10 days before</span></div>
+    <div class="rule-row"><span class="rule-range">4 months</span><span class="rule-norm">15 days before</span></div>
+    <div class="rule-row"><span class="rule-range">6 months</span><span class="rule-norm">1 month before</span></div>
+    <div class="rule-row"><span class="rule-range">9 months</span><span class="rule-norm">1 month before</span></div>
+    <div class="rule-row"><span class="rule-range">12 months</span><span class="rule-norm">1 month before</span></div>
+    <div class="rule-row"><span class="rule-range">24 months</span><span class="rule-norm">2 months before</span></div>
+    <div class="rule-row"><span class="rule-range">36 months</span><span class="rule-norm">3 months before</span></div>
+  </div>
+
+  <p class="footer-note">Works fully offline once installed.<br />Dates shown as DD/MM/YYYY · Based on In-store DS norms only.</p>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
